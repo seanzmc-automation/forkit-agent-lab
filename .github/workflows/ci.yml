@@ -39,3 +39,5 @@ jobs:
       - run: node validate.mjs native-version
         env:
           SAME_VERSION_BUILD: ${{ contains(github.event.pull_request.labels.*.name, 'same-version-build') && '1' || '0' }}
+
+# This comment belongs only to the test branch.
