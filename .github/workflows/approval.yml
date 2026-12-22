@@ -1,0 +1,14 @@
+name: Lab approval exercise
+on:
+  workflow_dispatch: {}
+
+permissions: {}
+
+jobs:
+  approval:
+    if: github.repository == 'seanzmc/forkit-agent-lab' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    environment: production
+    steps:
+      - run: echo "Lab approval received. This exercise ends here."
