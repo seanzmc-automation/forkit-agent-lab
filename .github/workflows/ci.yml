@@ -1,3 +1,4 @@
+# The fork sync exercise uses this comment to identify the upstream revision.
 name: Lab CI
 on:
   push:
