@@ -6,5 +6,6 @@
   { "items": 12, "boxes": 2 },
   { "items": 13, "boxes": 3 },
   { "items": 19, "boxes": 4 },
-  { "items": 25, "boxes": 5 }
+  { "items": 25, "boxes": 5 },
+  { "items": 31, "boxes": 6 }
 ]
